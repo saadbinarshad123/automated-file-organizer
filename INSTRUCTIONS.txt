@@ -1,0 +1,51 @@
+Hi! Thanks for checking out this project.
+This is a simple application that automatically sorts your files into specific folders based on their file types.
+Follow the steps below to run it properly.
+
+---
+
+SETUP INSTRUCTIONS
+
+There are no external datasets or models required for this project.
+
+1. Open the script (e.g., organizer.py) in any text editor or IDE.
+2. Locate the following line:
+   source_folder = r"path"
+3. Replace "path" with the actual absolute path of the folder you want to organize.
+
+---
+
+REQUIREMENTS
+
+Make sure Python 3 is installed.
+No external libraries are needed! This script uses Python's built-in `os` and `shutil` libraries, so you do not need to use pip install.
+
+---
+
+HOW TO RUN
+
+1. Open your terminal or command prompt.
+2. Navigate to the folder where your script is saved.
+3. Run the script using:
+
+CODE.py
+
+---
+
+HOW TO USE
+
+1. Add the target directory path into the script's source_folder variable.
+2. Run the script.
+3. Check your target folder to see all your files neatly sorted into respective category folders.
+
+---
+
+NOTES
+
+* Test the script on a sample folder first to avoid accidental misplacements.
+* The script only moves files; it will skip and ignore any existing subdirectories.
+* Any file extension that is not in the predefined list will automatically be moved to an "Others" folder.
+
+---
+
+— Saad Bin Arshad
