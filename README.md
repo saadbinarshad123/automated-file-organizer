@@ -37,6 +37,20 @@ Before running this script on important directories, it is highly recommended to
 
 ---
 
+## ⚠️ Windows SmartScreen Warning
+
+When running the `.exe`, Windows may show a SmartScreen warning.
+This happens because the app is self-signed (no paid code certificate). It's safe to proceed.
+
+**To bypass:**
+1. Click **"More info"** on the warning dialog
+2. Click **"Run anyway"**
+
+Prefer to trust nothing? Run directly from source instead:
+```bash
+pip install -r requirements.txt
+python file_organizer_updated.py
+```
 ## Author
 
 Saad Bin Arshad
